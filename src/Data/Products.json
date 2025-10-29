@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Velvet Crumb Cake",
+    "price": 5000,
+    "status": "Sold Out",
+    "description": "Where elegance meets indulgence in every bite.",
+    "image": "Product1.avif"
+  },
+  {
+    "id": 2,
+    "name": "Chocolate Fudge Cake",
+    "price": 4500,
+    "status": "Available",
+    "description": "Rich, moist, and topped with smooth chocolate ganache.",
+    "image": "Product2.avif"
+  },
+  {
+    "id": 3,
+    "name": "Vanilla Dream Cupcakes",
+    "price": 1800,
+    "status": "Available",
+    "description": "Soft vanilla cupcakes with a swirl of buttercream frosting.",
+    "image": "Product3.avif"
+  },
+  {
+    "id": 4,
+    "name": "Caramel Drizzle Brownies",
+    "price": 2500,
+    "status": "Sold Out",
+    "description": "Decadent brownies layered with gooey caramel.",
+    "image": "Product4.avif"
+  },
+  {
+    "id": 5,
+    "name": "Strawberry Cheesecake",
+    "price": 4000,
+    "status": "Available",
+    "description": "Creamy cheesecake topped with fresh strawberry glaze.",
+    "image": "Product5.avif"
+  },
+  {
+    "id": 6,
+    "name": "Almond Croissant",
+    "price": 900,
+    "status": "Available",
+    "description": "Flaky croissant filled with sweet almond paste.",
+    "image": "Product6.avif"
+  }
+]
